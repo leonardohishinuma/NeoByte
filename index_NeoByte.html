@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoByte</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav id="navbar" class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand text-light fs-1 fw-bold" href="#">NeoByte</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="bi-three-dots-vertical text-light"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="microfones.html">Microfones</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="monitores.html">Monitores</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-light text-light" type="submit">Search</button>
+                    </form>
+                    <button class="btn btn-outline-dark text-dark bg-light mx-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#loginOffcanvas" aria-controls="loginOffcanvas">
+                        Login/SignUp
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <h1 id="h1pro">Nossos produtos:</h1>
+
+    <div class="row m-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card" style="width: 18rem;">
+                <img src="https://cdn.awsli.com.br/2500x2500/2239/2239055/produto/22450993533bf7db670.jpg" class="card-img-top" alt="Teclado Gamer">
+                <div class="card-body">
+                    <h5 class="card-title">Teclado Knup Gamer Mecanico USB Iluminaçao PROGRAMÁVEL RGB TE-100</h5>
+                    <p class="card-text">R$240,00</p>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#alertaCarrinho">
+                        Comprar
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card" style="width: 18rem;">
+                <img src="https://cdn.awsli.com.br/2500x2500/2547/2547358/produto/343549626/teclado-gamer-mec-nico-k-mex-spectra-fury-kbl88-f2tdp4sg6f.webp" class="card-img-top" alt="Teclado Gamer">
+                <div class="card-body">
+                    <h5 class="card-title">Teclado Gamer Mecânico K-mex Spectra Fury KBL88</h5>
+                    <p class="card-text">R$115,00</p>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#alertaCarrinho">
+                        Comprar
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card" style="width: 18rem;">
+                <img src="https://keychronbrasil.com.br/cdn/shop/files/Keychron-V1-Max-QMK-VIA-Wireless-Custom-Mechanical-Keyboard-75-Percent-Layout-Fully-Assembled-Knob-for-Mac-Windows-Linux-Gateron-Jupiter-Red_3612689d-c9e1-4216-8b96-e6cbce450577.jpg?v=1724443621&width=1080" class="card-img-top" alt="Teclado mecanico gamer">
+                <div class="card-body">
+                    <h5 class="card-title">Keychron V1 Max QMK/VIA Teclado Mecânico Custom Wireless</h5>
+                    <p class="card-text">R$1.500,00</p>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#alertaCarrinho">
+                        Comprar
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card" style="width: 18rem;">
+                <img src="https://keychronbrasil.com.br/cdn/shop/files/Keychron-V1-Max-QMK-VIA-Wireless-Custom-Mechanical-Keyboard-75-Percent-Layout-Fully-Assembled-Knob-for-Mac-Windows-Linux-Gateron-Jupiter-Red_3612689d-c9e1-4216-8b96-e6cbce450577.jpg?v=1724443621&width=1080" class="card-img-top" alt="Teclado mecanico gamer">
+                <div class="card-body">
+                    <h5 class="card-title">Keychron V1 Max QMK/VIA Teclado Mecânico Custom Wireless</h5>
+                    <p class="card-text">R$1.500,00</p>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#alertaCarrinho">
+                        Comprar
+                    </button>
+                </div>
+            </div>
+        </div>
+    
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card" style="width: 18rem;">
+                <img src="https://liongames.com.br/wp-content/uploads/2025/02/15317070379-design-a-prova-dagua-e-alta-elasticidade-as-manchas-liquidas-podem-ser-limpas-com-agua-uso.jpg" class="card-img-top" alt="Teclado Gamer">
+                    <div class="card-body">
+                        <h5 class="card-title">Teclado Mecânico Gamer AULA F3261 60% RGB, SwitchRed, Branco</h5>
+                        <p class="card-text">R350,00</p>
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#alertaCarrinho">
+                        Comprar
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

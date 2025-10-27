@@ -1,0 +1,32 @@
+
+body{
+background-color: #556773;
+}
+
+#navbar{
+background-color: black;
+}
+
+#alinhar{
+color: #141726 ;
+text-align: center;
+
+}
+#h1pro{
+text-align: center;
+font: 60px;
+color: #d1e981;
+
+}
+
+    
+
+.card {
+            margin-bottom: 30px; /* adiciona espaço vertical */
+       height: 500px;
+       
+        }
+
+
+
+
